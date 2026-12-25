@@ -4,6 +4,54 @@ A Wordle-style Discord Activity inspired by the Counter-Strike 1.6 style.
 
 The activity uses Google Spreadsheets as a public/admin interface for managing and adding words to the database.
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/loading.png" alt="Loading" width="600">
+  <br>
+  <em>Image 1 — Loading</em>
+</p>
+<p align="center">
+  <img src="docs/screenshots/menu.png" alt="Menu" width="600">
+  <br>
+  <em>Image 2 — Menu</em>
+</p>
+<p align="center">
+  <img src="docs/screenshots/keyboard.png" alt="Keyboard" width="600">
+  <br>
+  <em>Image 3 — Keyboard</em>
+</p>
+<p align="center">
+  <img src="docs/screenshots/board.png" alt="Game board" width="600">
+  <br>
+  <em>Image 4 — Game board</em>
+</p>
+<p align="center">
+  <img src="docs/screenshots/score.png" alt="Score" width="600">
+  <br>
+  <em>Image 5 — Score</em>
+</p>
+<p align="center">
+  <img src="docs/screenshots/about.png" alt="About" width="600">
+  <br>
+  <em>Image 6 — About</em>
+</p>
+<p align="center">
+  <img src="docs/screenshots/quit.png" alt="Quit" width="600">
+  <br>
+  <em>Image 7 — Quit</em>
+</p>
+<p align="center">
+  <img src="docs/screenshots/game.png" alt="Game process" width="600">
+  <br>
+  <em>Image 8 — Game process</em>
+</p>
+<p align="center">
+  <img src="docs/screenshots/notification.png" alt="Notification" width="600">
+  <br>
+  <em>Image 9 — Notification</em>
+</p>
+
 ## Architecture
 
 | Part | Description |
